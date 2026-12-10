@@ -13,4 +13,6 @@ def main():
         Path("entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 if __name__ == "__main__":
+    assert "\n" not in ENTRY.strip() and len(ENTRY) <= 160
+    assert "Shipped" in ENTRY and "Blocked" in ENTRY
     main()
